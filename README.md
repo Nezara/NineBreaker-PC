@@ -73,10 +73,6 @@ The garage painter is expanded, with more ways to colour your AC, all previewed 
 
 <p align="center"><img src="docs/img/weathering.jpg" alt="Clean, rust and black rust weathering" width="100%"></p>
 
-**Booster flame colours:** pick the colour of your boosters' exhaust.
-
-<p align="center"><img src="docs/img/booster_flame.jpg" alt="Six booster flame colours" width="100%"></p>
-
 ## Decals and emblems
 
 Place your emblem anywhere on your AC's body, then scale and rotate it. Build your own emblems in the emblem editor, or start from the presets.
