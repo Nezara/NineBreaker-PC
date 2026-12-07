@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="Status" src="https://img.shields.io/badge/status-coming%20soon-c08a2a">
+  <a href="https://github.com/Nezara/NineBreaker-PC/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/Nezara/NineBreaker-PC?label=download&color=c08a2a"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-3a5a8a">
   <img alt="Requires your own copy" src="https://img.shields.io/badge/requires-your%20own%20PS2%20disc-8a3a4a">
   <img alt="Renderer" src="https://img.shields.io/badge/renderer-Vulkan%20%2B%20SDL3-3a8a5a">
@@ -16,7 +16,10 @@
 ---
 
 > [!NOTE]
-> **Coming soon.** This page is a preview. There is no download yet and no code here yet. Watch or star the repository to hear when the first release is out.
+> **The first release is out: [download it here](https://github.com/Nezara/NineBreaker-PC/releases/latest).** You need your own copy of the game. This is an early release, so expect some rough edges.
+
+> [!WARNING]
+> **A controller is strongly recommended.** Keyboard and mouse controls work, but they are still experimental.
 
 **NineBreaker PC** is a ground-up rewrite of **Armored Core: Nine Breaker** (PS2, 2004) for PC. It is not an emulator and not a patched copy of the game: the game's logic was decompiled and then written again on a new engine (Vulkan + SDL3). That engine runs the original rules, ACs and maps, adds a modern renderer, and makes room for things the PS2 never had.
 
@@ -25,7 +28,7 @@ It follows [ACNB-Decomp](https://github.com/Nezara/ACNB-Decomp), the earlier pro
 This is a hobby project made by one person with AI assistance. It isn't affiliated with or endorsed by FromSoftware or Agetec.
 
 > [!IMPORTANT]
-> **No game files are included, and none will ever be.** On first launch, NineBreaker PC imports the content it needs from a disc image of your own copy of the game.
+> **The game itself is not included, and never will be.** On first launch, NineBreaker PC imports the ACs, maps, menus and sound from a disc image of your own copy of the game.
 
 ## Two looks: MODERN and ORIGINAL
 
@@ -37,7 +40,7 @@ Switch any time between a **MODERN** renderer (physically based lighting and mat
 
 The original Versus mode allowed two ACs. NineBreaker PC allows up to **16** on the field.
 
-- **Free-for-all or up to 4 teams**, with Elimination and Deathmatch rules.
+- **Free-for-all or up to 4 teams**, with Elimination, Deathmatch and Duel rules.
 - **COM ACs** drawn from the game's ranked Arena pilots, so every slot can be filled.
 - **Observer slots** with a free camera and a follow camera.
 - **Split screen** for two players on one PC, each with their own save and garage.
@@ -46,12 +49,22 @@ The original Versus mode allowed two ACs. NineBreaker PC allows up to **16** on 
 
 <p align="center"><img src="docs/img/sixteen.jpg" alt="Sixteen ACs on Marine Base" width="100%"></p>
 
+## Duel
+
+Two ACs fight while everyone else watches and waits in line. The winner stays on, the next pilot steps in, and the map resets every round. Duel works with COM ACs and over the network.
+
+## Replay viewer
+
+Your last 10 battles are recorded automatically. **ACNB Replay Viewer** plays them back with free, follow and pilot cameras: pause, slow motion, fast forward, rewind, and a timeline you can jump around in.
+
+<p align="center"><img src="docs/img/replay_viewer.jpg" alt="The replay viewer following an AC in an eight-AC battle" width="100%"></p>
+
 ## Network play
 
 Host or join a lobby from the **MULTIPLAYER** menu. Lobbies on your network are found automatically, and the lobby list shows each one's map, mode, player count and ping. Inside a lobby you get chat, READY states, optional passwords and late joining.
 
-- **LAN** works today.
-- **ONLINE** (lobbies over the internet, peer-to-peer matches) is in testing.
+- **LAN** and **ONLINE**. Online play runs over Epic Online Services: no account and no port forwarding needed.
+- **Hold SELECT** in Deathmatch and Duel for the scoreboard: kills, deaths and ping.
 - Lockstep and rollback netcode, chosen per lobby.
 
 <p align="center"><img src="docs/img/lobby_list.jpg" alt="The LOBBY LIST with six LAN lobbies" width="100%"></p>
@@ -82,16 +95,28 @@ All of the game's Versus maps, drawn by the new engine.
 
 <p align="center"><img src="docs/img/maps.jpg" alt="Four Versus maps" width="100%"></p>
 
-## Also in the works
+## Also included
 
 - Higher frame rates (60, 90, 120 or uncapped) with smooth interpolation.
 - Named save files, each with its own autosave.
-- Gamepad support through SDL3.
+- Controllers through SDL3, with every battle button rebindable.
+- A check for new versions at startup, which can install them for you.
 
-## What you will need
+## Getting started
 
-- A PC running **Windows** with a Vulkan-capable graphics card.
-- A disc image of **your own copy** of Armored Core: Nine Breaker (US PS2 release).
+**You need**
+
+- **Windows 10 or 11** (64-bit) and a graphics card with **Vulkan 1.3**.
+- A disc image (**ISO** or **CHD**) of **your own copy** of Armored Core: Nine Breaker for PS2. The USA, Europe, Japan and Korea releases all work, and players with different releases can play together.
+- A **controller** (strongly recommended).
+
+**To play**
+
+1. Download the zip from the [latest release](https://github.com/Nezara/NineBreaker-PC/releases/latest) and unzip it anywhere.
+2. Run `Run-ACNB.bat`. Windows may warn about an unknown publisher, because the program isn't signed.
+3. Pick your disc image when asked. The import runs once.
+
+Found a bug? [Open an issue](https://github.com/Nezara/NineBreaker-PC/issues) and attach the newest file from the `logs` folder. Logs can contain folder names from your PC, so have a look before posting one.
 
 ## Support the people who made it
 
