@@ -39,7 +39,6 @@ The original Versus mode allowed two ACs. NineBreaker PC allows up to **16** on 
 - **Free-for-all or up to 4 teams**, with Elimination, Deathmatch and Duel rules.
 - **COM ACs** drawn from the game's ranked Arena pilots, so every slot can be filled.
 - **Observer slots** with a free camera and a follow camera.
-- **Split screen** for two players on one PC, each with their own save and garage.
 
 <p align="center"><img src="docs/img/battles.jpg" alt="1 v 1, 8 v 8 and a four-team battle" width="100%"></p>
 
