@@ -10,6 +10,8 @@
   <a href="https://github.com/Nezara/NineBreaker-PC/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/Nezara/NineBreaker-PC?label=download&color=c08a2a"></a>
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows-3a5a8a">
   <img alt="Requires your own copy" src="https://img.shields.io/badge/requires-your%20own%20PS2%20disc-8a3a4a">
+  <img alt="Regions" src="https://img.shields.io/badge/regions-USA%20%7C%20Europe%20%7C%20Japan%20%7C%20Korea-5a4a8a">
+  <img alt="Disc images" src="https://img.shields.io/badge/disc%20image-ISO%20%7C%20CHD-5a4a8a">
   <img alt="Renderer" src="https://img.shields.io/badge/renderer-Vulkan%20%2B%20SDL3-3a8a5a">
 </p>
 
@@ -92,21 +94,32 @@ All of the game's Versus maps, drawn by the new engine.
 - Controllers through SDL3, with every battle button rebindable.
 - A check for new versions at startup, which can install them for you.
 
+## Every region, ISO or CHD
+
+| Your copy | Works |
+| --- | --- |
+| USA | ✅ |
+| Europe | ✅ |
+| Japan (Japanese text) | ✅ |
+| Korea (Korean text) | ✅ |
+
+Disc images can be **ISO** or **CHD**. Players with copies from different regions can play together.
+
 ## Getting started
 
 **You need**
 
 - **Windows 10 or 11** (64-bit) and a graphics card with **Vulkan 1.3**.
-- A disc image (**ISO** or **CHD**) of **your own copy** of Armored Core: Nine Breaker for PS2. The USA, Europe, Japan and Korea releases all work, and players with different releases can play together.
+- A disc image of **your own copy** of Armored Core: Nine Breaker for PS2, from [any region, as ISO or CHD](#every-region-iso-or-chd).
 - A **controller** (strongly recommended).
 
 **To play**
 
 1. Download the zip from the [latest release](https://github.com/Nezara/NineBreaker-PC/releases/latest) and unzip it anywhere.
-2. Run `Run-ACNB.bat`. Windows may warn about an unknown publisher, because the program isn't signed.
+2. Run `NineBreaker.exe`. Windows may warn about an unknown publisher, because the program isn't signed.
 3. Pick your disc image when asked. The import runs once.
 
-Found a bug? [Open an issue](https://github.com/Nezara/NineBreaker-PC/issues) and attach the newest file from the `logs` folder. Logs can contain folder names from your PC, so have a look before posting one.
+Found a bug? [Open an issue](https://github.com/Nezara/NineBreaker-PC/issues) and attach the newest file from the `logs` folder (`Run-ACNB-Log.bat` opens it for you when you quit). Logs can contain folder names from your PC, so have a look before posting one.
 
 ## Support the people who made it
 
