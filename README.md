@@ -23,16 +23,10 @@
 
 **NineBreaker PC** is a ground-up rewrite of **Armored Core: Nine Breaker** (PS2, 2004) for PC. It is not an emulator and not a patched copy of the game: the game's logic was decompiled and then written again on a new engine (Vulkan + SDL3). That engine runs the original rules, ACs and maps, adds a modern renderer, and makes room for things the PS2 never had.
 
-It follows [ACNB-Decomp](https://github.com/Nezara/ACNB-Decomp), the earlier proof of concept that ran the decompiled Versus mode on PC.
-
 This is a hobby project made by one person with AI assistance. It isn't affiliated with or endorsed by FromSoftware or Agetec.
 
 > [!IMPORTANT]
 > **The game itself is not included, and never will be.** On first launch, NineBreaker PC imports the ACs, maps, menus and sound from a disc image of your own copy of the game.
-
-## Two looks: MODERN and ORIGINAL
-
-Switch any time between a **MODERN** renderer (physically based lighting and materials, new water, sharper effects) and an **ORIGINAL** mode that keeps the PS2 picture: same lighting, same colours, same screen effects.
 
 <p align="center"><img src="docs/img/original_vs_modern.jpg" alt="The same frame in ORIGINAL (left) and MODERN (right)" width="100%"></p>
 
