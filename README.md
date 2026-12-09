@@ -20,8 +20,8 @@
 > [!NOTE]
 > **The first release is out: [download it here](https://github.com/Nezara/NineBreaker-PC/releases/latest).** You need your own copy of the game. This is an early release, so expect some rough edges.
 
-> [!WARNING]
-> **A controller is strongly recommended.** Keyboard and mouse controls work, but they are still experimental.
+> [!TIP]
+> **Keyboard support is now included.** A controller is still the recommended way to play.
 
 **NineBreaker PC** is a ground-up rewrite of **Armored Core: Nine Breaker** (PS2, 2004) for PC. It is not an emulator and not a patched copy of the game: the game's logic was decompiled and then written again on a new engine (Vulkan + SDL3). That engine runs the original rules, ACs and maps, adds a modern renderer, and makes room for things the PS2 never had.
 
@@ -90,7 +90,7 @@ All of the game's Versus maps, drawn by the new engine.
 
 - Higher frame rates (60, 90, 120 or uncapped) with smooth interpolation.
 - Named save files, each with its own autosave.
-- Controllers through SDL3, with every battle button rebindable.
+- Controller and keyboard support, with every battle button rebindable.
 - A check for new versions at startup, which can install them for you.
 
 ## Every region, ISO or CHD
@@ -110,7 +110,7 @@ Disc images can be **ISO** or **CHD**. Players with copies from different region
 
 - **Windows 10 or 11** (64-bit) and a graphics card with **Vulkan 1.3**.
 - A disc image of **your own copy** of Armored Core: Nine Breaker for PS2, from [any region, as ISO or CHD](#every-region-iso-or-chd).
-- A **controller** (strongly recommended).
+- A **controller** (recommended) or a keyboard.
 
 **To play**
 
@@ -118,7 +118,17 @@ Disc images can be **ISO** or **CHD**. Players with copies from different region
 2. Run `NineBreaker.exe`. Windows may warn about an unknown publisher, because the program isn't signed.
 3. Pick your disc image when asked. The import runs once.
 
-Found a bug? [Open an issue](https://github.com/Nezara/NineBreaker-PC/issues) and attach the newest file from the `logs` folder (`Run-ACNB-Log.bat` opens it for you when you quit). Logs can contain folder names from your PC, so have a look before posting one.
+## Feedback and community
+
+Feedback is always welcome. Nine Breaker means a lot to the people who play it, and the aim is to do it justice.
+
+- **Competitive communities:** if you run or play in an Armored Core competitive scene, I'm glad to provide support and make improvements that help your matches and events. Please reach out or post an issue.
+- **Contributing:** if you'd like to help with the project, please reach out on the Armored Core Discord.
+- **Bugs:** [open an issue](https://github.com/Nezara/NineBreaker-PC/issues) and attach the newest file from the `logs` folder (`Run-ACNB-Log.bat` opens it for you when you quit). Logs can contain folder names from your PC, so have a look before posting one.
+
+## About the source code
+
+NineBreaker PC is closed source for now. That is a deliberate choice to keep the project in one piece while it is still taking shape, and the plan is to open source the project once all major bugs and issues have been addressed.
 
 ## Support the people who made it
 
